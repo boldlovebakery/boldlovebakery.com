@@ -110,7 +110,7 @@ See [Cloudflare's setup guide](https://developers.cloudflare.com/web-analytics/g
 
 The About page includes the current farm, bakery, and partner stories, with each section linking visitors to the online store.
 
-The blog includes the published `whats-in-a-name` article and a local draft template. The published article appears at `/blog/whats-in-a-name/`, in the blog listing, and in RSS; the About page links to it with “Read the full story.” The shared navigation shows Blog while at least one post is published; drafts do not count.
+The blog includes the published `whats-in-a-name` article and a local draft template. The published article appears at `/blog/whats-in-a-name/`, in the blog listing, and in RSS; the About page links to it with “Read the full story.” The shared navigation always shows Blog, regardless of how many posts are published.
 
 ## Writing and publishing blog posts
 
@@ -140,8 +140,6 @@ To hide the “Shop Bold Love Online” button and footer link on an individual 
 Run `npm run dev` and visit `/blog/` or `/blog/draft-template/` to preview drafts. Drafts have a visible label and a `noindex` directive. They are completely excluded from production article routes, listings, and RSS; the feed excludes drafts even during development. A local preview is not an access-controlled publishing system, so do not put confidential material in the repository.
 
 To publish, replace the template content, choose the publication date, and change `draft: true` to `draft: false`. Posts sort newest first. Dates do not schedule publication: even a future-dated non-draft post will appear in the next deployment.
-
-The Blog navigation link is temporarily guarded in `src/components/SiteHeader.astro`. Once the second blog post has been published, remove the `showBlog` guard and render the Blog navigation item unconditionally. Update the corresponding navigation expectations in `tests/blog.test.js` and `tests/site.test.js` at the same time.
 
 Run `npm test`, then `npm run preview` to inspect the production output (without drafts). Missing required metadata or an image without alternative text fails the build. Publishing still requires the normal GitHub Pages deployment described below; editing a file or previewing locally does not deploy it.
 

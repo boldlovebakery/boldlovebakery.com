@@ -30,9 +30,9 @@ She replied, "Yes, and five minutes ago I was scrubbing the air vents of the fri
 
 Of course she was! When you buy from Serina, you can feel her dedication to her customers and her passion for the quality of her product. As customers, we can taste the difference it makes in her amazing coffee!
 
-**Buying local also means our dollars stay in the community and help it grow.**
+**Buying local means our dollars stay in the community and help it grow.**
 
-And, our dollars are more likely to support the charities and organizations that serve our neighbors. I recently read that local businesses give about 250% more to local nonprofits than large businesses do. That really rang true for me.
+Our dollars are also more likely to support the charities and organizations that serve our neighbors. I recently read that local businesses give about 250% more to local nonprofits than large businesses do. That really rang true for me.
 
 <figure style="float: left; width: 320px; max-width: 50%; margin: 1.25em 1.5rem 1rem 0;">
 
