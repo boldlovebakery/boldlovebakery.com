@@ -3,7 +3,7 @@ title: "What's in a Name?"
 description: "The origin story of Bold Love."
 publishDate: 2026-11-13
 draft: false
-showShopLink: true
+showShopLink: false
 # updatedDate: 2026-09-19
 # featureImage: ../../assets/images/family.png
 # featureImageAlt: A family photo of Kim, George, Clay, and Olivia.
